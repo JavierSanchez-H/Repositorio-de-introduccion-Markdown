@@ -61,3 +61,46 @@ Enlaces a la página web del [IES Celia Viñas][1] y a [GitHub][2].
 
 ![](https://iescelia.org/web/wp-content/uploads/2012/05/iescelia_1950.jpg)
 
+* puntos 
+* con "*"
+* Item 3
+* Item 4
+
+* Sep ueden hacer gerarkias
+  * Item 1.1
+  * Item 1.2
+* Item 2
+  * Item 2.1
+* Item 3
+* Item 4
+
+
+1. Y NUMERADO
+2. Item 2
+3. Item 3
+4. Item 4
+
+
+| Encabezado 1 | Encabezado 2 | Encabezado 3
+| --- | --- | --- | ---
+| Fila 1.1 | Fila 1.2 | Fila 1.3
+| Fila 2.1 | Fila 2.2 | Fila 2.3
+| Fila 3.1 | Fila 3.2 | Fila 3.3
+
+para incluir un salto del ionea  
+ponemos dos espacios
+
+Este texto no es una cita.
+> CItamos texto con >
+
+Párrafo 1.
+
+<!-Comentario que luego no aparece -->
+
+Párrafo 2.
+
+![imagen :)](/images/descarga.jpeg)
+
+
+
+ [Ir a pagina de Markdown igual](/Markdown.txt)
